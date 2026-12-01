@@ -148,3 +148,23 @@ python src/main_semantico.py --usuario marsalvatore28 --archivo prueba_marlo_sem
 python src/main_semantico.py --usuario marsalvatore28 --archivo prueba_marlo_semantico_error.lua
 python -m pytest tests
 ```
+
+## Interfaz gráfica
+
+```sh
+python src/interfaz.py
+```
+
+En Windows también se puede abrir con doble clic en `interfaz.bat`.
+
+1. Elegir el integrante y su algoritmo de `src/pruebas/algoritmos/`.
+2. Cambiar el código en el editor. El análisis usa lo que está en el editor,
+   así que no hace falta guardar el archivo.
+3. Elegir el análisis (léxico, sintáctico, semántico o las tres fases) y
+   presionar «Analizar» o F5.
+
+Las líneas con error se marcan en rojo y al hacer clic en un error el editor
+salta a esa línea. «Restaurar original» (Ctrl+R) deja el código como estaba en
+el archivo. El menú «Insertar error de ejemplo» agrega al final una línea con
+un error de cada fase. Si «Guardar log» está activo, cada análisis guarda su
+log en `src/pruebas/resultados/` con el usuario del integrante.
