@@ -59,7 +59,7 @@ class InterfazLua:
         ttk.Button(controls, text="Analizar código", style="Run.TButton",
                    command=self.analizar).pack(side="right")
 
-        body = tk.Frame(root, bg="#f4f6fb", padx=22, pady=(0, 20))
+        body = tk.Frame(root, bg="#f4f6fb", padx=22, pady=0)
         body.pack(fill="both", expand=True)
         left = tk.Frame(body, bg="white", highlightbackground="#deddea",
                         highlightthickness=1)
